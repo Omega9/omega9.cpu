@@ -1,0 +1,8 @@
+{
+  "id": "omega9.cpu",
+  "type": "widget",
+  "title": "CPU",
+  "description": "Your processor usage",
+  "version": 1,
+  "released": "2026-12-24"
+}
